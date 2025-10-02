@@ -1,0 +1,33 @@
+Funcion InterseccionConjuntos(A, B)
+    n = tamaño de A
+    m = tamaño de B
+    Crear arreglo C de tamaño mínimo(n, m)
+    k = 0
+
+    Para i = 0 hasta n-1
+        Para j = 0 hasta m-1
+            Si A[i] = B[j] Entonces
+                existe = FALSO
+                Para t = 0 hasta k-1
+                    Si C[t] = A[i] Entonces
+                        existe = VERDADERO
+                    Fin Si
+                Fin Para
+                Si existe = FALSO Entonces
+                    C[k] = A[i]
+                    k = k + 1
+                Fin Si
+            Fin Si
+        Fin Para
+    Fin Para
+
+    // Crear arreglo exacto
+    Crear arreglo Resultado de tamaño k
+    Para i = 0 hasta k-1
+        Resultado[i] = C[i]
+    Fin Para
+
+    Retornar Resultado
+Fin Funcion
+
+

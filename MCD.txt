@@ -1,0 +1,8 @@
+Funcion MCD(a, b)
+    Mientras b ≠ 0 hacer
+        temp = b
+        b = a mod b
+        a = temp
+    Fin Mientras
+    Retornar a
+Fin Funcion

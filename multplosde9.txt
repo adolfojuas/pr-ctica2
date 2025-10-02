@@ -1,0 +1,17 @@
+Funcion EsMultiploDe9(n)
+    Si n < 10 Entonces
+        Si n = 9 o n = 0 Entonces
+            Retornar VERDADERO
+        Sino
+            Retornar FALSO
+    Fin Si
+
+    suma = 0
+    temp = n
+    Mientras temp > 0 hacer
+        suma = suma + (temp mod 10)
+        temp = temp div 10
+    Fin Mientras
+
+    Retornar EsMultiploDe9(suma)
+Fin Funcion

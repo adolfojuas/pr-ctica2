@@ -1,0 +1,34 @@
+Funcion UnionConjuntos(A, B)
+    n = tamaño de A
+    m = tamaño de B
+    Crear arreglo C de tamaño n + m
+    k = 0  // índice de elementos válidos
+
+    // Copiar A
+    Para i = 0 hasta n-1
+        C[k] = A[i]
+        k = k + 1
+    Fin Para
+
+    // Copiar elementos de B que no estén en C
+    Para j = 0 hasta m-1
+        existe = FALSO
+        Para t = 0 hasta k-1
+            Si B[j] = C[t] Entonces
+                existe = VERDADERO
+            Fin Si
+        Fin Para
+        Si existe = FALSO Entonces
+            C[k] = B[j]
+            k = k + 1
+        Fin Si
+    Fin Para
+
+    // Crear arreglo exacto
+    Crear arreglo Resultado de tamaño k
+    Para i = 0 hasta k-1
+        Resultado[i] = C[i]
+    Fin Para
+
+    Retornar Resultado
+Fin Funcion

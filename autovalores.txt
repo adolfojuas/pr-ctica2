@@ -1,0 +1,19 @@
+funcion autovalores_matriz(A)
+    Declarar Matriz B[n][n]
+    Para i desde 1 hasta n hacer
+        Para j desde 1 hasta n hacer
+            Si i = j Entonces
+                B[i][j] ← A[i][j] - λ   # término simbólico
+            SiNo
+                B[i][j] ← A[i][j]
+            FinSi
+        FinPara
+    FinPara
+
+    # Paso 2: Calcular el polinomio característico
+    polinomio ← Determinante(B)
+
+    # Paso 3: Resolver la ecuación polinomio = 0
+    raices ← ResolverEcuacion(polinomio)
+retornar raices
+FinFuncion

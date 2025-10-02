@@ -1,0 +1,5 @@
+Funcion MCM(a, b)
+    divisor = MCD(a, b)
+    resultado = (a * b) / divisor
+    Retornar resultado
+Fin Funcion

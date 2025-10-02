@@ -1,0 +1,29 @@
+
+    Funcion Determinante(A, n)
+        Si n = 2 Entonces
+            retornar A[0][0] * A[1][1] - A[0][1] * A[1][0]
+        FinSi
+
+        det ← 0
+        Para j desde 0 hasta n-1 hacer
+            // Crear submatriz de tamaño (n-1)x(n-1) usando arreglos
+            Definir subMatriz[0..n-2][0..n-2]
+
+            filaSub ← 0
+            Para i desde 1 hasta n-1 hacer
+                colSub ← 0
+                Para k desde 0 hasta n-1 hacer
+                    Si k ≠ j Entonces
+                        subMatriz[filaSub][colSub] ← A[i][k]
+                        colSub ← colSub + 1
+                    FinSi
+                FinPara
+                filaSub ← filaSub + 1
+            FinPara
+
+            signo ← (-1)^j
+            det ← det + signo * A[0][j] * Determinante(subMatriz, n-1)
+        FinPara
+
+        retornar det
+    FinFuncion

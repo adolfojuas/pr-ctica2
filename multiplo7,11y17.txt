@@ -1,0 +1,31 @@
+Función MULTIPLO_7(n)
+    n ← valor absoluto de n
+    Si n < 10 entonces
+        Devolver (n = 0 o n = 7)
+    Fin Si
+
+    ultimo ← n % 10
+    resto ← n // 10
+    Devolver MULTIPLO_7(resto - 2 * ultimo)
+Fin Función
+
+Función MULTIPLO_11(n, signo = 1, suma = 0)
+    n ← valor absoluto de n
+    Si n = 0 entonces
+        Devolver (suma % 11 = 0)
+    Fin Si
+
+    digito ← n % 10
+    Devolver MULTIPLO_11(n // 10, -signo, suma + signo * digito)
+Fin Función
+
+Función MULTIPLO_17(n)
+    n ← valor absoluto de n
+    Si n < 17 entonces
+        Devolver (n = 0 o n = 17)
+    Fin Si
+
+    ultimo ← n % 10
+    resto ← n // 10
+    Devolver MULTIPLO_17(resto - 5 * ultimo)
+Fin Función
